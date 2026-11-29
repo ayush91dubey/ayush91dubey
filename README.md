@@ -43,7 +43,7 @@ I am a third-year Computer Science student who turns ideas into working products
 | 🎓 **Studying** | PSIT (Computer Science & Engineering, 3rd year) |
 | 📍 **Base** | Kanpur, Uttar Pradesh, India |
 | 🌱 **Learning** | System design, LLM-powered applications |
-| 💬 **Ask me about** | React, Node.js, FastAPI,SQL,Java,Python,LLM's|
+| 💬 **Ask me about** | React, Node.js,FastAPI, SQL, Tableau, PowerBI, Java, Python, LLM's, System Design, Data Structure and Algorithms|
 | ⚡ **Seeking** | Internships in software development and AI/ML |
 
 </details>
